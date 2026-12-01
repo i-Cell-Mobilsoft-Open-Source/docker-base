@@ -36,8 +36,8 @@ jobs:
 
       - name: Configure GIT for signed commit
         run: |
-          git config --global user.name "${{ env.TECH_USER_USERNAME }}"
-          git config --global user.email "${{ env.TECH_USER_EMAIL }}"
+          git config --global user.name "${{ vars.TECH_USER_USERNAME }}"
+          git config --global user.email "${{ vars.TECH_USER_EMAIL }}"
           git config --global user.signingkey "${{ secrets.GPG_KEY_ID_GITHUB_TECHUSER }}"
           git config --global commit.gpgsign true
           git config --global tag.gpgSign true
